@@ -1,0 +1,34 @@
+<!--
+* File: telepulesek.html
+* Author: Nagy Áron
+* Copyright: 2026, Nagy Áron
+* Group: Szoft IIN
+* Date: 2026-12-07
+* Github: https://github.com/lopnifox/
+* Licenc: MIT
+-->
+
+<h1>Települések</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th>Név</th>
+      <th>Megye</th>
+      <th>Terület (km²)</th>
+      <th>Népesség (fő)</th>
+      <th>Népsűrűség (fő/km²)</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (t of telepulesek; track t.nev) {
+      <tr>
+        <td>{{ t.nev }}</td>
+        <td>{{ t.megye }}</td>
+        <td class="szam">{{ t.terulet | number: '1.0-2' }}</td>
+        <td class="szam">{{ t.nepesseg }}</td>
+        <td class="szam">{{ t.nepsuruseg | number: '1.0-2' }}</td>
+      </tr>
+    }
+  </tbody>
+</table>

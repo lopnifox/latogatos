@@ -1,0 +1,39 @@
+/*
+* File: telepulesek.css
+* Author: Nagy Áron
+* Copyright: 2026, Nagy Áron
+* Group: Szoft IIN
+* Date: 2026-12-07
+* Github: https://github.com/lopnifox/
+* Licenc: MIT
+*/
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 800px;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #2c3e50;
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+tbody tr:hover {
+  background-color: #dfe9f3;
+}
+
+.szam {
+  text-align: right;
+}
